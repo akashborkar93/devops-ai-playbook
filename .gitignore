@@ -34,3 +34,7 @@ Thumbs.db
 
 # Environment variables
 .env
+
+# Terraform plan files (contain resource details; do not commit)
+tfplan*.out
+*.tfplan
